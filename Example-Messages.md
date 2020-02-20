@@ -1,6 +1,6 @@
-# Messages sent **from** the gateway (over the "g2c" topic)
+## Messages sent **from** the gateway (over the "g2c" topic)
 
-## Device Characteristic Value Changed
+### Device Characteristic Value Changed
 
 ```json
 {
@@ -114,7 +114,7 @@
 }
 ```
 
-## Scan Result
+### Scan Result
 
 ```json
 {
@@ -144,7 +144,7 @@
 }
 ```
 
-## Device Connect Result
+### Device Connect Result
 
 ```json
 {
@@ -235,7 +235,7 @@
 }
 ```
 
-## Device Discover Result
+### Device Discover Result
 
 ```json
 {
@@ -1001,7 +1001,7 @@
 }
 ```
 
-## Device Descriptor Value Changed
+### Device Descriptor Value Changed
 
 ```json
 {
