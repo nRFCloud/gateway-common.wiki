@@ -1419,3 +1419,95 @@ To Subscribe to a characteristic (change the "Play" button to a "Stop" button in
     "messageId": 91
 }
 ```
+
+## Messages sent **to** the gateway over the c2g topic
+
+### Start scanning operation
+```json
+{
+	"id": "1f39bfa0-1d67-420b-b887-58cdf24cbdaa",
+	"type": "operation",
+	"operation": {
+		"type": "scan",
+		"scanTimeout": 3,
+		"scanType": 0,
+		"scanReporting": "instant",
+		"filter": {
+			"name": "",
+			"rssi": -100
+		}
+	}
+}
+```
+
+### Device discover operation
+```json
+{
+	"id": "94a48311-eaeb-4d33-b752-83ddc888970b",
+	"type": "operation",
+	"operation": {
+		"type": "device_discover",
+		"deviceAddress": "D6:57:7D:CC:50:17"
+	}
+}
+```
+
+### Device characteristic write operation
+```json
+{
+	"id": "1c5e9a15-1f62-4358-a5e7-45990a2c81c4",
+	"type": "operation",
+	"operation": {
+		"type": "device_characteristic_value_write",
+		"deviceAddress": "D6:57:7D:CC:50:17",
+		"serviceUUID": "EF6801009B3549339B1052FFA9740042",
+		"characteristicUUID": "EF6801019B3549339B1052FFA9740042",
+		"characteristicValue": [78, 97, 116, 84, 104, 105, 110, 103, 121]
+	}
+}
+```
+
+### Device descriptor write operation
+```json
+{
+	"id": "5b11e4c8-5ab7-47e9-81dc-76f772dda9e1",
+	"type": "operation",
+	"operation": {
+		"type": "device_descriptor_value_write",
+		"deviceAddress": "D6:57:7D:CC:50:17",
+		"serviceUUID": "EF6802009B3549339B1052FFA9740042",
+		"characteristicUUID": "EF6802019B3549339B1052FFA9740042",
+		"descriptorValue": [1, 0],
+		"descriptorUUID": "2902"
+	}
+}
+```
+
+### Device characteristic read operation
+```json
+{
+	"id": "9940b97a-4bca-4198-bc0b-24dc61ce3342",
+	"type": "operation",
+	"operation": {
+		"type": "device_characteristic_value_read",
+		"deviceAddress": "D6:57:7D:CC:50:17",
+		"serviceUUID": "EF6801009B3549339B1052FFA9740042",
+		"characteristicUUID": "EF6801019B3549339B1052FFA9740042"
+	}
+}
+```
+
+### Device descriptor read operation
+```json
+{
+	"id": "1991805b-83f9-40c9-bd01-2cd8e2ea685a",
+	"type": "operation",
+	"operation": {
+		"type": "device_descriptor_value_read",
+		"deviceAddress": "D6:57:7D:CC:50:17",
+		"serviceUUID": "EF6802009B3549339B1052FFA9740042",
+		"characteristicUUID": "EF6802019B3549339B1052FFA9740042",
+		"descriptorUUID": "2902"
+	}
+}
+```
